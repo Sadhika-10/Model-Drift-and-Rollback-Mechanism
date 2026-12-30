@@ -1,0 +1,13 @@
+{
+  "history": [
+    { "drift": 0, "version": "v2" },
+    { "drift": 0.27, "version": "v2" },
+    { "drift": 0, "version": "v2" },
+    { "drift": null, "version": "v2" },
+    { "drift": 0.88, "version": "v2" },
+    { "drift": 3.45, "version": "v1" },
+    { "drift": 3.45, "version": "v1" }
+  ],
+  "rolled_back_at": 5,
+  "verified": true
+}
